@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat AI",
+  "description": "A sophisticated conversational AI interface powered by Google's Gemini 2.5 and 3.0 models, featuring multimodal support, streaming responses, and code syntax highlighting.",
+  "requestFramePermissions": []
+}
